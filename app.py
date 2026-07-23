@@ -6,7 +6,8 @@ fortunes = [
     "A thrilling time is in your immediate future!",
     "Your code will compile on the first try today.",
     "An unexpected automated task will save you hours of work!",
-    "Great things take time—keep building your AI portfolio!"
+    "Great things take time—keep building your AI portfolio!",
+    "I survived another day of learning n8n!"
 ]
 
 jokes = [
