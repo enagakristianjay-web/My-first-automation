@@ -7,7 +7,9 @@ fortunes = [
     "Your code will compile on the first try today.",
     "An unexpected automated task will save you hours of work!",
     "Great things take time—keep building your AI portfolio!",
-    "I survived another day of learning n8n!"
+    "I survived another day of learning n8n!",
+    "Every workflow you finish makes Future Chan a little stronger.",
+    "My laptop fan is my biggest supporter—it cheers loudly every time I study."
 ]
 
 jokes = [
@@ -38,7 +40,7 @@ Joke: {selected_joke}
 print(message)
 
 # Save to a local text file
-with open("fortune_result.txt", "w", encoding="utf-8") as file:
+with open("my_daily_fortune.txt", "w", encoding="utf-8") as file:
     file.write(message)
 
-print("✨ Successfully saved your fortune to 'fortune_result.txt'!")
+print("✨ Successfully saved your fortune to 'my_daily_fortune.txt'!")
